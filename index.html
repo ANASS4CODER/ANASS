@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>ANASS MEDIA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="logo.jpg" />
+    <link rel="apple-touch-icon" href="logo.jpg" />
+    <meta name="description" content="ANASS MAGOURI - Développeur passionné du Maroc" />
+    <meta name="author" content="Coder ANASS" />
+    <meta property="og:title" content="ANASS MAGOURI PAGE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <style>
+        /* Reset & Base Styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 16px;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #e0f7fa 0%, #fdfdfd 100%);
+            color: #333;
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        /* Header Styles */
+        header {
+            background-color: #00796b;
+            padding: 1.5rem 1rem;
+            text-align: center;
+            color: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        header h1 {
+            font-size: clamp(1.5rem, 4vw, 2rem);
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        /* Main Content */
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+            gap: 1.5rem;
+            padding: 2.5rem 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .image-box {
+            background-color: white;
+            border-radius: 12px;
+            padding: 1.25rem;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+        }
+
+        .image-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+        }
+
+        .image-box h3 {
+            color: #ff5722;
+            margin-bottom: 0.75rem;
+            font-size: 1.2rem;
+            font-weight: 600;
+        }
+
+        .image-container {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            position: relative;
+            padding-top: 56.25%; /* Ratio 16:9 pour les images */
+        }
+
+        .image-container img {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+
+        .image-box:hover .image-container img {
+            transform: scale(1.05);
+        }
+
+        /* Responsive Adjustments */
+        @media (max-width: 768px) {
+            .container {
+                padding: 1.5rem 1rem;
+                gap: 1rem;
+            }
+            
+            .image-box {
+                padding: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            header {
+                padding: 1rem;
+            }
+            
+            header h1 {
+                font-size: 1.3rem;
+            }
+            
+            .image-box h3 {
+                font-size: 1.1rem;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            header {
+                background-color: white !important;
+                color: black !important;
+                box-shadow: none !important;
+            }
+            
+            .container {
+                grid-template-columns: 1fr;
+                padding: 0.5in;
+            }
+            
+            .image-box {
+                page-break-inside: avoid;
+                box-shadow: none !important;
+                border: 1px solid #ddd;
+            }
+            
+            .image-container {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>📷 Galerie Photo de Coder ANASS</h1>
+    </header>
+
+    <main class="container">
+        <article class="image-box">
+            <h3>🌄 Photo 1</h3>
+            <div class="image-container">
+                <img src="logo1.jpg" alt="Description de la photo 1">
+            </div>
+        </article>
+        <article class="image-box">
+            <h3>🏙️ Photo 2</h3>
+            <div class="image-container">
+                <img src="logo2.jpg" alt="Description de la photo 2">
+            </div>
+        </article>
+        <article class="image-box">
+            <h3>🌊 Photo 3</h3>
+            <div class="image-container">
+                <img src="logo3.jpg" alt="Description de la photo 3">
+            </div>
+        </article>
+        <article class="image-box">
+            <h3>🌅 Photo 4</h3>
+            <div class="image-container">
+                <img src="logo4.jpg" alt="Description de la photo 4">
+            </div>
+        </article>
+    </main>
+</body>
+</html>
+<!--<!DOCTYPE html>
+<meta charset="UTF-8">
+    <title>ANASS MEDIA</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="icon" href="logo.jpg" />
+    <link rel="apple-touch-icon" href="logo.jpg" />
+    <meta name="description" content="ANASS MAGOURI - Développeur passionné du Maroc" />
+    <meta name="author" content="Coder ANASS" />
+    <meta property="og:title" content="ANASS MAGOURI PAGE" />
+    <meta property="og:type" content="website" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(to right, #e0f7fa, #fdfdfd);
+            color: #333;
+        }
+
+        header {
+            background-color: #00796b;
+            padding: 20px;
+            text-align: center;
+            color: white;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        header h1 {
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 40px;
+        }
+
+        .video-box {
+            background-color: white;
+            border-radius: 12px;
+            padding: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .video-box:hover {
+            transform: scale(1.03);
+            box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+        }
+
+        .video-box h3 {
+            color: #ff5722;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+
+        video {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>👨‍💻 Bienvenue sur la chaîne de Coder ANASS</h1>
+    </header>
+
+    <section class="container">
+        <div class="video-box">
+            <h3>🎥 Video 1</h3>
+            <video src="vid1.mp4" controls></video>
+        </div>
+        <div class="video-box">
+            <h3>🎥 Video 2</h3>
+            <video src="vid2.mp4" controls></video>
+        </div>
+        <div class="video-box">
+            <h3>🎥 Video 3</h3>
+            <video src="vid 3.mp4" controls></video>
+        </div>
+        <div class="video-box">
+            <h3>🎥 Video 4</h3>
+            <video src="vid4.mp4" controls></video>
+        </div>
+    </section>
+
+</body>
+</html>
+-->
+<!--
+<meta charset ="UTF-8">
+ <meta name="viewport"content="width=device-width" initial-scale=1,0">
+        <link rel="icon" href="logo.jpg"/>
+<body>
+    <h1><mark>je suis</mark></h1>
+        <div dir="ltr"><h2>IM ANASS</h2>
+        <h3><strong style="color: rgb(12, 208, 136);">IM ANASS</strong></h6>
+            <a href="contact.html">CONTACT ME PAGE</a>
+            <div style="height: 270px; background-color: #d3e3fd; display: flex; justify-content: center; align-items: center;">
+                    <img src="oeil 3.jpg" alt="oeil humain" style="max-width: 100%; max-height: 100%;">
+                </div>
+
+
+    </body>
+-->
